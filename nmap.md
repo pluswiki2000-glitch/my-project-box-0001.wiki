@@ -1,4 +1,6 @@
 Nmap 7.99SVN ( https://nmap.org )
+***
+
 使用方法: nmap [Scan Type(s)] [Options] {target specification}
 
 TARGET SPECIFICATION:
