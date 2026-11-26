@@ -332,5 +332,3 @@ Securityを最優先にするのであれば、Cloudflare Malware BlockingとQua
 [Quad9 公式サイト](https://www.quad9.net/)
 
 ---
-
-※本資料は前回答をMarkdownに変換したものです。機能仕様等の再検証は行っていません。図はMermaid形式、評価グラフは比較表に変換しています。
